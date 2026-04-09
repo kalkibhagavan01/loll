@@ -1,0 +1,11 @@
+# SCD — generated / local (Phase 1 defaults; extend per deployment)
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+*.log

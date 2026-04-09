@@ -1,0 +1,91 @@
+{
+    "process_id": "8d3e7608-9d74-4c68-a144-be8db6d31d38",
+    "process_name": "loll",
+    "global_config": {
+        "ml_inspector": {
+            "enabled": true,
+            "governance_enabled": true,
+            "monitoring_enabled": true,
+            "streaming_endpoints": true,
+            "compliance_tracking": true
+        },
+        "model_visualizer_integration": {
+            "enabled": true,
+            "base_url": "http://localhost:8000",
+            "api_key": "admin",
+            "auto_bridge": true,
+            "bridge_timeout": 30
+        },
+        "http_listener_config": {
+            "host_name": "0.0.0.0",
+            "http_port": 8000
+        },
+        "process_api_config": {
+            "host_name": "0.0.0.0",
+            "port": 8082
+        },
+        "api_registration": {
+            "enabled": true,
+            "mcp_server_url": "http://localhost:9000",
+            "api_key": null,
+            "auto_register": false,
+            "manual_control": true,
+            "registration_delay": 5,
+            "retry_attempts": 3,
+            "retry_delay": 5,
+            "timeout": 120,
+            "business_unit": "global",
+            "department": "it",
+            "organization": "demo",
+            "environment": "dev"
+        }
+    },
+    "bus_config": {
+        "execution_mode": "IN_MEMORY",
+        "event_bus_type": "IN_MEMORY",
+        "protocol": {
+            "protocol": "WEBSOCKET",
+            "host": "localhost",
+            "port": 8888
+        },
+        "host": "localhost",
+        "port": "8888",
+        "redis": {
+            "host": "localhost",
+            "port": 6379
+        }
+    },
+    "flows": [],
+    "compliance": {
+        "enabled": true,
+        "debug_mode": false,
+        "level": "GDPR",
+        "data_types": {
+            "personal": {
+                "level": "STRICT",
+                "pii_handling": "anonymize",
+                "retention_days": 30
+            },
+            "financial": {
+                "level": "PCI_DSS",
+                "pii_handling": "encrypt",
+                "retention_days": 7
+            },
+            "academic": {
+                "level": "FERPA",
+                "pii_handling": "mask",
+                "retention_days": 90
+            }
+        },
+        "results_handling": "compliance_aware",
+        "user_visibility": "clean",
+        "audit_enabled": true,
+        "fallback_strategy": "continue_with_warning",
+        "anomaly_logging": {
+            "enabled": true,
+            "separate_logs": true,
+            "structured_format": true,
+            "human_readable": true
+        }
+    }
+}
