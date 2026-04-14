@@ -1,5 +1,11 @@
 {
     "id": "260f6519-0470-4dbb-8393-c482f3009b7e",
+    "type": "CustomNode",
+    "position": {
+        "x": 100,
+        "y": 300
+    },
+    "_file": "start_marker.json",
     "node_name": "start_marker",
     "node_nature": "MARKER",
     "node_type": "MARKER",
