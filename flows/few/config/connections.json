@@ -8,14 +8,8 @@
         },
         {
             "from_node": "decision_node",
-            "to_node": "file_outbound",
-            "connection_name": "decision_node_to_file_outbound",
-            "connection_type": "link"
-        },
-        {
-            "from_node": "file_outbound",
             "to_node": "end_marker",
-            "connection_name": "file_outbound_to_end_marker",
+            "connection_name": "decision_node_to_end_marker",
             "connection_type": "link"
         }
     ]
