@@ -5,38 +5,7 @@
         "x": 281.8196287683042,
         "y": 335.0778955928791
     },
-    "node_name": "decision_node",
-    "node_nature": "UTILITY",
-    "node_type": "DECISION",
-    "module_path": "node.psense.decision.decision_node",
-    "class_name": "DecisionNode",
-    "image": "decision",
-    "label": "decision_node",
     "description": "Generic decision engine that evaluates business rules using DMN, Prolog, or simple JSON rules. Routes messages based on rule evaluation outcomes.",
-    "node_config": {
-        "rule_engine": "simple",
-        "rules": {
-            "example_rule": "data.field == 'value'"
-        },
-        "decision_routing": {
-            "approve": {
-                "action": "continue_flow",
-                "topic": "flow_id"
-            },
-            "escalate": {
-                "action": "route_to_hitl",
-                "topic": "task_id"
-            },
-            "reject": {
-                "action": "route_to_error",
-                "topic": "error_handler"
-            }
-        },
-        "optional_properties": {
-            "rule_file": "",
-            "enable_hitl": false
-        }
-    },
     "input_schema": {
         "type": "object",
         "properties": {
@@ -75,5 +44,37 @@
     "_filePath": "core/decision_node.json",
     "nodeFormat": "custom",
     "modulePath": "node.psense.decision.decision_node",
-    "className": "DecisionNode"
+    "className": "DecisionNode",
+    "_file": "decision_node.json",
+    "node_name": "decision_node",
+    "node_nature": "UTILITY",
+    "node_type": "DECISION",
+    "module_path": "node.psense.decision.decision_node",
+    "class_name": "DecisionNode",
+    "image": "decision",
+    "label": "decision_node",
+    "node_config": {
+        "rule_engine": "simple",
+        "rules": {
+            "example_rule": "data.field == 'value'"
+        },
+        "decision_routing": {
+            "approve": {
+                "action": "continue_flow",
+                "topic": "flow_id"
+            },
+            "escalate": {
+                "action": "route_to_hitl",
+                "topic": "task_id"
+            },
+            "reject": {
+                "action": "route_to_error",
+                "topic": "error_handler"
+            }
+        },
+        "optional_properties": {
+            "rule_file": "",
+            "enable_hitl": false
+        }
+    }
 }
